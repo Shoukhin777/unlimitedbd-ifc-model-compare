@@ -1,0 +1,14 @@
+# IFC Model Compare
+
+> See what changed between two versions of an IFC building model: added, removed, moved, reshaped, and every changed property.
+
+- README.md: purpose, file format, accuracy and limits
+- core.py
+- examples/new.ifc
+- examples/old.ifc
+- step.py
+- test_tool.py
+- tool.py
+
+Limits: Elements are matched by GlobalId, so both files must come from the same model. A program that gives every element a new ID makes a comparison impossible, and the tool warns about it. It reports that a shape changed, not how. Only plain .ifc files are read, not .ifcZIP or ifcXML.
+It reads the files you name and writes only the outputs you ask for. It uses no network.

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-ifc-model-compare",
+  "title": "IFC Model Compare",
+  "summary": "See what changed between two versions of an IFC building model: added, removed, moved, reshaped, and every changed property.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py old.ifc new.ifc --html report.html",
+    "inputs": "Two .ifc files",
+    "outputs": "Text, HTML and JSON reports",
+    "limitations": "Elements are matched by GlobalId, so both files must come from the same model. A program that gives every element a new ID makes a comparison impossible, and the tool warns about it. It reports that a shape changed, not how. Only plain .ifc files are read, not .ifcZIP or ifcXML."
+  },
+  "source_files": [
+    "core.py",
+    "examples/new.ifc",
+    "examples/old.ifc",
+    "step.py",
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "ifc",
+    "bim",
+    "openbim",
+    "architecture",
+    "diff",
+    "revit",
+    "construction",
+    "python",
+    "open-source",
+    "unlimitedbd-labs"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  }
+}
